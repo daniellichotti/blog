@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>dlichotti</title>
+      <link>https://blog.dlichotti.cloud</link>
+      <description>Últimas 10 notas on dlichotti</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Bem-vindo</title>
+    <link>https://blog.dlichotti.cloud/</link>
+    <guid>https://blog.dlichotti.cloud/</guid>
+    <description><![CDATA[ Olá! Aqui eu publico minhas anotações sobre programação, infraestrutura e o que mais eu estiver estudando. Assuntos React Node.js . ]]></description>
+    <pubDate>Wed, 23 Dec 2026 17:54:54 GMT</pubDate>
+  </item><item>
+    <title>Node.js</title>
+    <link>https://blog.dlichotti.cloud/node/</link>
+    <guid>https://blog.dlichotti.cloud/node/</guid>
+    <description><![CDATA[ Anotações sobre Node.js: runtime, APIs, streams e backend. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 17:54:54 GMT</pubDate>
+  </item><item>
+    <title>React</title>
+    <link>https://blog.dlichotti.cloud/react/</link>
+    <guid>https://blog.dlichotti.cloud/react/</guid>
+    <description><![CDATA[ Anotações sobre React: hooks, componentes, padrões e performance. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 17:54:54 GMT</pubDate>
+  </item><item>
+    <title>Primeiro post de Node</title>
+    <link>https://blog.dlichotti.cloud/node/primeiro-post-node</link>
+    <guid>https://blog.dlichotti.cloud/node/primeiro-post-node</guid>
+    <description><![CDATA[ Post de exemplo, gerado na criação do blog. Pode apagar ou editar. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Primeiro post de React</title>
+    <link>https://blog.dlichotti.cloud/react/primeiro-post</link>
+    <guid>https://blog.dlichotti.cloud/react/primeiro-post</guid>
+    <description><![CDATA[ Post de exemplo, gerado na criação do blog. Pode apagar ou editar. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
